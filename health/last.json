@@ -1,23 +1,23 @@
 {
- "ts": "2026-12-27T05:49:34+00:00",
+ "ts": "2026-12-27T13:23:20+00:00",
  "resultado": "INDISPONIVEL",
  "status_supabase": "NAO_UTILIZADO",
  "alvo": "https://solan-7174f681.base44.app/functions/ouvidoria",
- "latencia_ms": 565,
+ "latencia_ms": 591,
  "checks": {
   "url_neutra": {
    "http": 200,
-   "ms": 278,
+   "ms": 232,
    "ok": true
   },
   "home": {
    "http": 404,
-   "ms": 169,
+   "ms": 193,
    "ok": false
   },
   "busca": {
    "http": 404,
-   "ms": 118,
+   "ms": 166,
    "ok": false,
    "entradas": 0
   }
